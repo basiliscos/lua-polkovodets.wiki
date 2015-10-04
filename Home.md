@@ -2,6 +2,6 @@
 
 Все данные должны быть расположены в `data/db`
 
-1. *unit-definitions.csv* - список определений юнита (а-ля pg.udb)
-1. *weapons.csv* - список оружия
+1. [done] *unit-definitions.csv* - список определений юнита (а-ля pg.udb)
+1. [done] *weapons.csv* - список оружия
 

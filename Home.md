@@ -13,3 +13,6 @@
 | -        | `weapon-classes.csv`                 | классы оружия                          |
 | -        | `weapon-movement-types.csv`          | типы передвижения юнитов               |
 | -        | `armed-forces.csv`                   | вооружённые силы (а-ля заголовок pg.udb со всеми размерами, + подключает все вышеупомянутые файлы)|
+| -        | `weather-types.csv`                  | перечень типов погодных условий (pg.tdb) |
+| -        | `terrain-types.csv`                  | перечеть типов хексов (pg.tdb)           |
+| -        | `landscape.csv`                      | объединяет `weather-types.csv` и `terrain-types.csv`, задёт размеры территории (хексов), иконки и т.п.|

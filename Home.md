@@ -8,10 +8,10 @@
 | ✓        | `unit-definitions.csv`               | список определений юнита (а-ля pg.udb) | 
 | ✓        | `unit-classes.csv`                   | список классов юнитов (а-ля pg.udb)    |
 | ✓        | `weapons.csv`                        | список оружия                          |
-| -        | `weapon-types.csv`                   | типы оружия                            |
-| -        | `weapon-categories.csv`              | категории оружия                       |
-| -        | `weapon-target-types.csv`            | типы целей (мишений) для оружия        |
-| -        | `weapon-classes.csv`                 | классы оружия                          |
+| ✓        | `weapon-types.csv`                   | типы оружия                            |
+| ✓        | `weapon-categories.csv`              | категории оружия                       |
+| ✓        | `weapon-target-types.csv`            | типы целей (мишений) для оружия        |
+| ✓        | `weapon-classes.csv`                 | классы оружия                          |
 | ✓        | `weapon-movement-types.csv`          | типы передвижения юнитов (нет иконок)  |
 | -        | `armed-forces.csv`                   | вооружённые силы (а-ля заголовок pg.udb со всеми размерами, + подключает все вышеупомянутые файлы)|
 | ✓        | `weather-types.csv`                  | перечень типов погодных условий (pg.tdb); нету флагов у погодных условий |
